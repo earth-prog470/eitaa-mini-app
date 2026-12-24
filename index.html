@@ -4,22 +4,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>برنامه کارهای من</title>
+  <title>مدیریت مالی من</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <main class="app">
-    <h1>📝 کارهای من</h1>
-    <p>امروز قراره چه کارهایی انجام بدی؟</p>
+    <header>
+      <h1>💰 مدیریت مالی من</h1>
+      <p>دخل و خرجت رو هوشمندانه مدیریت کن</p>
+    </header>
 
-    <div class="input-area">
-      <input id="taskInput" type="text" placeholder="یک کار جدید بنویس...">
-      <button id="addButton">اضافه کن +</button>
-    </div>
+    <section class="summary">
+      <div class="card balance">
+        <span>موجودی کل</span>
+        <h2 id="balance">۰ تومان</h2>
+      </div>
 
-    <ul id="taskList"></ul>
+      <div class="cards">
+        <div class="card income">
+          <span>درآمد</span>
+          <h3 id="income">۰ تومان</h3>
+        </div>
 
-    <p id="counter">۰ کار انجام‌شده</p>
+        <div class="card expense">
+          <span>هزینه</span>
+          <h3 id="expense">۰ تومان</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="transaction-form">
+      <h2>ثبت تراکنش جدید</h2>
+
+      <input id="title" type="text" placeholder="عنوان تراکنش">
+
+      <input id="amount" type="number" placeholder="مبلغ به تومان">
+
+      <select id="type">
+        <option value="expense">هزینه</option>
+        <option value="income">درآمد</option>
+      </select>
+
+      <select id="category">
+        <option value="خوراک">خوراک</option>
+        <option value="خرید">خرید</option>
+        <option value="حمل‌ونقل">حمل‌ونقل</option>
+        <option value="قبض">قبض</option>
+        <option value="حقوق">حقوق</option>
+        <option value="سایر">سایر</option>
+      </select>
+
+      <button id="addTransaction">ثبت تراکنش</button>
+    </section>
+
+    <section class="history">
+      <h2>تاریخچه تراکنش‌ها</h2>
+      <ul id="transactionList"></ul>
+    </section>
+
   </main>
 
   <script src="script.js"></script>

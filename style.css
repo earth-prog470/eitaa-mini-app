@@ -5,43 +5,132 @@
 
 body {
   margin: 0;
+  padding: 20px;
   min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
   font-family: Tahoma, sans-serif;
-  background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+  background: #f0f3f8;
+  color: #263248;
 }
 
-.container {
-  width: 90%;
-  max-width: 400px;
-  padding: 35px 20px;
+.app {
+  max-width: 480px;
+  margin: auto;
+}
+
+header {
   text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #174ea6;
+}
+
+header p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+}
+
+.card span {
+  font-size: 14px;
+}
+
+.balance {
+  background: linear-gradient(135deg, #155eef, #5145cd);
+  color: white;
+}
+
+.balance h2 {
+  font-size: 27px;
+  margin-bottom: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.income {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.expense {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.transaction-form,
+.history {
   background: white;
-  border-radius: 20px;
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+  box-shadow: 0 5px 20px #00000008;
 }
 
-h1 {
-  color: #1e40af;
+.transaction-form h2,
+.history h2 {
+  font-size: 18px;
+  margin-top: 0;
 }
 
-p {
-  color: #64748b;
-  line-height: 2;
+input,
+select,
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input,
+select {
+  border: 1px solid #dce2eb;
+  background: white;
 }
 
 button {
-  padding: 13px 30px;
   border: none;
-  border-radius: 10px;
   background: #2563eb;
   color: white;
-  font-size: 16px;
+  font-weight: bold;
   cursor: pointer;
 }
 
-button:hover {
-  background: #1d4ed8;
+button:active {
+  transform: scale(0.98);
+}
+
+#transactionList {
+  list-style: none;
+  padding: 0;
+}
+
+#transactionList li {
+  padding: 13px;
+  margin-top: 10px;
+  background: #f5f7fb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.delete-btn {
+  width: auto;
+  margin: 0;
+  padding: 8px 10px;
+  background: #ef4444;
 }
