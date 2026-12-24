@@ -4,17 +4,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>مینی اپ من</title>
+  <title>برنامه کارهای من</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <main class="app">
+    <h1>📝 کارهای من</h1>
+    <p>امروز قراره چه کارهایی انجام بدی؟</p>
 
-  <div class="container">
-    <h1>سلام! 👋</h1>
-    <p>به اولین مینی اپ من خوش آمدی.</p>
-    <button id="myButton">شروع کن</button>
-    <p id="message"></p>
-  </div>
+    <div class="input-area">
+      <input id="taskInput" type="text" placeholder="یک کار جدید بنویس...">
+      <button id="addButton">اضافه کن +</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <p id="counter">۰ کار انجام‌شده</p>
+  </main>
 
   <script src="script.js"></script>
 </body>
